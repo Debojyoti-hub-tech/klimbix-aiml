@@ -20,7 +20,7 @@ Open a terminal in the repository folder and run:
 py marks_manager.py
 ```
 
-Use the menu to add students, view an average and grade, find the topper, or save the records to `marks.txt`. Option 4 replaces `marks.txt` with the current list.
+Use the menu to add students, view an average and grade, find the topper, or save the records to `marks.txt`.
 
 ## Tools
 Python · Google Colab · Git · GitHub
